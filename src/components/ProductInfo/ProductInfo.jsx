@@ -58,6 +58,7 @@ const ProductInfo = (props) => {
           </h2>
           <div className="product-info__description">
             <p> {product.description}</p>
+            <p className="planner-product-link"><a href="/planner/">Спроектировать мебель в 3D ↗</a></p>
           </div>
 
         </div>

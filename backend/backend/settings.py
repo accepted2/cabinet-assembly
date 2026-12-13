@@ -125,13 +125,11 @@ MEDIA_ROOT = BASE_DIR / 'media'
 
 STATIC_URL = '/assets/'
 
-STATICFILES_DIRS = [
-    r"C:\Users\salek\WebstormProjects\cabinet-assembly\dist\assets",
-    r"C:\Users\salek\WebstormProjects\cabinet-assembly\dist",
-]
+FRONTEND_DIST = BASE_DIR.parent / 'dist'
+STATICFILES_DIRS = [p for p in (FRONTEND_DIST / 'assets', FRONTEND_DIST) if p.is_dir()]
 
 MEDIA_URL = '/media/'
-MEDIA_ROOT = r"C:\Users\salek\WebstormProjects\cabinet-assembly\backend\media"
+MEDIA_ROOT = BASE_DIR / 'media'
 
 # Default primary key field type
 # https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field

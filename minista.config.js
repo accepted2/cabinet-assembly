@@ -3,7 +3,7 @@ import path from 'path'
 
 export default defineConfig({
   root: "",
-  base: "/",
+  base: process.env.CABINET_BASE || "/",
   public: "public",
   out: "dist",
   assets: {

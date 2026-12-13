@@ -5,7 +5,8 @@
   "scripts": {
     "start": "minista",
     "build": "minista build",
-    "preview": "minista preview"
+    "preview": "minista preview",
+    "build:planner": "node scripts/build-planner.mjs"
   },
   "prettier": {
     "semi": false

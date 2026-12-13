@@ -7,6 +7,7 @@ export const menuItems = [
     label: 'Каталог',
     href: '/#categories'
   },
+  {label: '3D-планировщик', href: '/planner/'},
   {
     label: 'О нас',
     href: '#benefits'

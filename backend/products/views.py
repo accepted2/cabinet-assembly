@@ -79,3 +79,7 @@ def cabinets(request):
 def hallways(request):
     products = Product.objects.filter(type='hallways')
     return render(request, 'hallway.html', {'products': products})
+
+
+def planner(request):
+    return render(request, 'planner.html')
